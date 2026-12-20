@@ -1,14 +1,20 @@
-
 :root {
-  --cream: #f5f0e7;
-  --paper: #faf8f3;
-  --sage: #78816d;
-  --sage-dark: #626c59;
-  --sand: #d8cbb9;
-  --brown: #51483e;
-  --light-brown: #8d8174;
-  --white: #ffffff;
+  --cream: #F6EDE4;
+  --paper: #FBF7F2;
+  --sage: #6F7551;
+  --sage-dark: #4E203A;
+  --sand: #B98B8E;
+  --brown: #4E203A;
+  --light-brown: #792E43;
+  --white: #FFFFFF;
+
+  --plum: #4E203A;
+  --burgundy: #792E43;
+  --dusty-rose: #B98B8E;
+  --olive: #6F7551;
+  --warm-white: #F6EDE4;
 }
+
 
 * {
   margin: 0;
