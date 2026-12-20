@@ -1,5 +1,5 @@
 
-const weddingDate = new Date("2027-11-27T15:00:00+01:00").getTime();
+const weddingDate = new Date("2027-11-27T14:00:00+01:00").getTime();
 
 function updateCountdown() {
   const now = Date.now();
