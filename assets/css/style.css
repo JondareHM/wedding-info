@@ -403,6 +403,7 @@ h1 em, h2 em {
 
 /* Billede i højre side */
 
+
 .location-image {
   grid-column: 2;
   grid-row: 1;
@@ -410,7 +411,7 @@ h1 em, h2 em {
   height: 100%;
   min-height: 430px;
   overflow: hidden;
-  background: var(--sand);
+  background: var(--cream);
 }
 
 .location-image img {
@@ -418,8 +419,9 @@ h1 em, h2 em {
   width: 100%;
   height: 100%;
   min-height: 430px;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
+  background: var(--cream);
   transition: transform .6s ease;
 }
 
